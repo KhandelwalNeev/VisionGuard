@@ -1,0 +1,90 @@
+# Dataset files
+data/
+datasets/
+MVTecAD/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+.conda/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Model weights and checkpoints
+*.ckpt
+*.pth
+*.pt
+*.onnx
+*.pkl
+*.joblib
+*.safetensors
+
+# Model caches
+.cache/
+cache/
+torch_cache/
+huggingface_cache/
+
+# Training logs
+lightning_logs/
+wandb/
+mlruns/
+*.log
+
+# Temporary files
+temp/
+tmp/
+*.tmp
+
+# Compressed archives
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# Environment secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Testing caches
+.pytest_cache/
+.coverage
+
+# Generated experiment directories
+results/robustness/
+results/inference/bottle/
+
+# Keep experimental CSV files, figures,
+# summaries and qualitative comparisons.
+
+
+# Generated inference outputs
+results/inference/
+
+# Local dataset-derived visualizations
+results/qualitative/
+
+# Keep screenshots local until redistribution is verified
+assets/
+
+# Local model downloads
+*.bin
+*.ckpt
+*.safetensors

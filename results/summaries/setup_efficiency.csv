@@ -1,0 +1,7 @@
+,setup_seconds,setup_seconds,setup_seconds,setup_peak_gpu_memory_mb,setup_peak_gpu_memory_mb,setup_peak_gpu_memory_mb
+,mean,median,max,mean,median,max
+model_config,,,,,,
+WinCLIP 0-shot,22.27,20.9,27.72,897.5566666666667,899.645,903.95
+WinCLIP 1-shot,22.74666666666667,22.695,23.46,903.2616666666667,905.1500000000001,915.71
+WinCLIP 8-shot,41.12,41.065,42.51,914.585,916.8399999999999,925.45
+PatchCore,158.42166666666665,149.04,222.7,2903.0399999999995,2797.04,3457.04

@@ -1,0 +1,70 @@
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    max-width: 1500px;
+}
+
+[data-testid="stMetric"] {
+    background-color: rgba(128, 128, 128, 0.07);
+    border: 1px solid rgba(128, 128, 128, 0.2);
+    border-radius: 12px;
+    padding: 18px;
+}
+
+[data-testid="stMetricValue"] {
+    font-size: 30px;
+    font-weight: 700;
+}
+
+[data-testid="stSidebar"] {
+    border-right: 1px solid rgba(128, 128, 128, 0.2);
+}
+
+.hero-container {
+    background: linear-gradient(
+        120deg,
+        #0f172a,
+        #1e3a5f,
+        #155e75
+    );
+    padding: 35px;
+    border-radius: 16px;
+    margin-bottom: 25px;
+    color: white;
+}
+
+.hero-title {
+    font-size: 42px;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.hero-subtitle {
+    font-size: 18px;
+    color: #dbeafe;
+}
+
+.section-title {
+    font-size: 24px;
+    font-weight: 700;
+    margin-top: 20px;
+    margin-bottom: 15px;
+}
+
+.footer {
+    text-align: center;
+    font-size: 13px;
+    opacity: 0.65;
+    margin-top: 40px;
+    padding: 15px;
+}
+
+.stButton > button {
+    border-radius: 8px;
+    font-weight: 600;
+    min-height: 42px;
+}
+
+.stDownloadButton > button {
+    border-radius: 8px;
+}

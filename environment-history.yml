@@ -1,0 +1,7 @@
+name: VisionGuard
+channels:
+  - defaults
+dependencies:
+  - python=3.12
+  - ipykernel
+prefix: D:\Anaconda_installation\envs\VisionGuard
